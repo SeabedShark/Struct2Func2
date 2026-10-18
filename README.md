@@ -4,7 +4,7 @@ have introduced new opportunities for protein function prediction
 by integrating semantic reasoning beyond conventional sequence
 based inference. However, current approaches remain largely
 classification based and overlook structural and semantic protein
-information. To address this, we propose GEMAProt, a text enhanced LLM framework that performs instruction based semantic
+information. To address this, we propose GEMAProt, a text enhanced LLM framework that performs instruction based semantic
 augmentation to align multimodal protein representations. These
 aligned embeddings are fused through a lightweight projection
 mechanism and conditioned into a protein adapted LLaMA
